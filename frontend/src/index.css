@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f5f0;
+  --color-sheet: #ffffff;
+  --color-stone: #efece4;
+  --color-rule: #dfdbd1;
+  --color-rule-strong: #c8c2b4;
+  --color-ink: #141413;
+  --color-ink-secondary: #4e4c46;
+  --color-ink-muted: #767268;
+  --color-forest: #1d4e3e;
+  --color-forest-hover: #163d30;
+  --color-forest-soft: #e6efe9;
+  --color-terracotta: #b4532a;
+  --color-terracotta-soft: #f7ebe4;
+  --color-cobalt: #2d4a6b;
+  --color-cobalt-soft: #e8eef4;
+  --color-danger: #9e2a2b;
+  --color-danger-soft: #f8e8e8;
+
+  --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: var(--color-forest-soft);
+    color: var(--color-forest);
+  }
+
+  button:not(:disabled),
+  a[href],
+  summary,
+  select {
+    cursor: pointer;
+  }
+}
+
+/* Tactile subtle scrollbar matching archival rag paper */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-muted);
+}
+
+/* Subtle archival hairline grid for paper depth */
+.paper-rule-grid {
+  background-image: linear-gradient(to right, var(--color-rule) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-rule) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Realistic restrained editorial shadow */
+.shadow-editorial {
+  box-shadow: 0 10px 30px -14px rgba(20, 20, 19, 0.14), 0 2px 6px -2px rgba(20, 20, 19, 0.06);
+}
+
+@keyframes caret-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.streaming-cursor::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  background-color: var(--color-terracotta);
+  animation: caret-blink 0.9s step-end infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streaming-cursor::after {
+    animation: none;
+  }
+}

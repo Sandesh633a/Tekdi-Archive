@@ -1,0 +1,13 @@
+EMPLOYEE ONBOARDING FAQ
+
+1. Laptop and Equipment Allocation
+New engineers receive a laptop, 27-inch external monitor, USB-C dock, and noise-cancelling headset during Week 1. Hardware replacement requests are eligible after 36 months of active service.
+
+2. VPN and Git Repository Access
+VPN certificates are provisioned through Okta within 24 hours of onboarding completion. Submit a ticket to #it-helpdesk if your GitHub organization invitation expires.
+
+3. IT Helpdesk Hours
+The IT Helpdesk operates Monday through Friday from 9:00 AM to 7:00 PM IST. For urgent P1 security lockouts after hours, call the emergency on-call rotation listed in the Security Playbook.
+
+4. Probation Review Timeline
+Full-time hires undergo a structured 90-day probation review covering technical delivery, documentation quality, and team collaboration. Mentors submit midpoint feedback at Day 45.

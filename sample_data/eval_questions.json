@@ -1,0 +1,119 @@
+[
+  {
+    "id": "q01",
+    "question": "How many days per week can employees work remotely after probation?",
+    "collection": "policies",
+    "skill": "policy-qa",
+    "answerable": true,
+    "expected_sources": ["hr_remote_policy.pdf"],
+    "expected_facts": ["3 days", "90-day"]
+  },
+  {
+    "id": "q02",
+    "question": "What is the annual entitlement and maximum carry forward for Earned Leave?",
+    "collection": "policies",
+    "skill": "policy-qa",
+    "answerable": true,
+    "expected_sources": ["hr_remote_policy.pdf"],
+    "expected_facts": ["18 days", "12 days"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the monthly broadband internet reimbursement limit and approval requirement?",
+    "collection": "policies",
+    "skill": "policy-qa",
+    "answerable": true,
+    "expected_sources": ["hr_remote_policy.pdf"],
+    "expected_facts": ["INR 1,500", "Monthly"]
+  },
+  {
+    "id": "q04",
+    "question": "What is the initial acknowledgement SLA and resolution target for a P1 Critical incident?",
+    "collection": "policies",
+    "skill": "policy-qa",
+    "answerable": true,
+    "expected_sources": ["security_incident_playbook.md"],
+    "expected_facts": ["15 minutes", "4 hours"]
+  },
+  {
+    "id": "q05",
+    "question": "Within how many hours must a GDPR personal data breach be reported to regulators?",
+    "collection": "policies",
+    "skill": "policy-qa",
+    "answerable": true,
+    "expected_sources": ["security_incident_playbook.md"],
+    "expected_facts": ["72 hours"]
+  },
+  {
+    "id": "q06",
+    "question": "What are the default chunk_size, chunk_overlap, and rrf_k values in the technical spec?",
+    "collection": "engineering",
+    "skill": "tech-spec-explainer",
+    "answerable": true,
+    "expected_sources": ["platform_api_spec.docx"],
+    "expected_facts": ["800", "140", "60"]
+  },
+  {
+    "id": "q07",
+    "question": "What authentication method and rate limit apply to the /mcp endpoint?",
+    "collection": "engineering",
+    "skill": "tech-spec-explainer",
+    "answerable": true,
+    "expected_sources": ["platform_api_spec.docx"],
+    "expected_facts": ["Bearer", "120 req/min"]
+  },
+  {
+    "id": "q08",
+    "question": "What is the target TTFT and p95 full answer latency on a 1,000-page corpus?",
+    "collection": "engineering",
+    "skill": "tech-spec-explainer",
+    "answerable": true,
+    "expected_sources": ["platform_api_spec.docx"],
+    "expected_facts": ["2 seconds", "8 seconds"]
+  },
+  {
+    "id": "q09",
+    "question": "Give an executive summary of the H1 2026 knowledge platform budget and MCP rollout date.",
+    "collection": "executive",
+    "skill": "executive-summariser",
+    "answerable": true,
+    "expected_sources": ["release_roadmap_q1.html"],
+    "expected_facts": ["USD 45,000", "2026-05-15"]
+  },
+  {
+    "id": "q10",
+    "question": "When are new hires eligible for hardware replacement and what are IT Helpdesk hours?",
+    "collection": "policies",
+    "skill": "auto",
+    "answerable": true,
+    "expected_sources": ["onboarding_faq.txt"],
+    "expected_facts": ["36 months", "9:00 AM"]
+  },
+  {
+    "id": "q11",
+    "question": "What is the company cryptocurrency bonus stipend and pet insurance coverage?",
+    "collection": "all",
+    "skill": "auto",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_facts": []
+  },
+  {
+    "id": "q12",
+    "question": "Who won the 2026 FIFA World Cup final and what was the score?",
+    "collection": "all",
+    "skill": "auto",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_facts": []
+  },
+  {
+    "id": "q13",
+    "question": "What is the exact Terraform module version used for Kubernetes GPU autoscaling?",
+    "collection": "all",
+    "skill": "auto",
+    "answerable": false,
+    "expected_sources": [],
+    "expected_facts": []
+  }
+]

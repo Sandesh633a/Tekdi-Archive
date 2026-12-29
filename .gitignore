@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime SQLite & logs
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.log
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Local AI agent skill metadata
+.agents/
+skills-lock.json

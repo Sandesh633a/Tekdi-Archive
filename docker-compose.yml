@@ -1,0 +1,35 @@
+services:
+  rag-api:
+    build: .
+    container_name: tekdi-rag-assistant
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      - MCP_AUTH_TOKEN=${MCP_AUTH_TOKEN:-change-me-local-dev-token}
+    volumes:
+      - ./data:/app/data
+      - ./skills:/app/skills
+    command: ["sh", "-c", "python sample_data/generate_sample_docs.py && python -m app.eval.run_eval --use-live-db && uvicorn app.api.main:app --host 0.0.0.0 --port 8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+
+  rag-mcp-http:
+    build: .
+    container_name: tekdi-rag-mcp-http
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env.example
+    environment:
+      - MCP_AUTH_TOKEN=${MCP_AUTH_TOKEN:-change-me-local-dev-token}
+    volumes:
+      - ./data:/app/data
+      - ./skills:/app/skills
+    command: ["python", "-m", "app.mcp_server.server", "--transport", "http", "--host", "0.0.0.0", "--port", "8001"]
+    depends_on:
+      - rag-api

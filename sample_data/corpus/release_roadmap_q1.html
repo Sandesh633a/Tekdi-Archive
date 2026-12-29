@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Q1-Q2 2026 Knowledge Platform Roadmap</title></head>
+<body>
+  <h1>Q1–Q2 2026 Knowledge Platform Roadmap</h1>
+  <p>Executive brief summarizing priorities, budget allocation, milestones, and key risks for the Internal AI Knowledge Assistant program.</p>
+
+  <h2>Strategic Objectives</h2>
+  <ul>
+    <li>Cut average internal policy lookup time from 18 minutes to under 2 minutes by Q2 2026.</li>
+    <li>Achieve at least 90% citation accuracy and 95% refusal precision on out-of-scope questions.</li>
+    <li>Onboard 4 engineering squads to Claude Desktop / Cursor MCP integration by May 15, 2026.</li>
+  </ul>
+
+  <h2>Quarterly Milestones and Budget</h2>
+  <table>
+    <thead>
+      <tr><th>Milestone</th><th>Target Date</th><th>Owner</th><th>Approved Budget</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Hybrid RAG Ingestion MVP</td><td>2026-02-15</td><td>AI Platform Team</td><td>USD 12,000</td><td>Completed</td></tr>
+      <tr><td>Skills Hot-Reload Framework</td><td>2026-03-31</td><td>Applied AI Lead</td><td>USD 8,500</td><td>In Progress</td></tr>
+      <tr><td>MCP Server Rollout (stdio + HTTP)</td><td>2026-05-15</td><td>Developer Experience</td><td>USD 14,000</td><td>Planned</td></tr>
+      <tr><td>1,000-Page Load &amp; Security Audit</td><td>2026-06-20</td><td>SRE &amp; Security</td><td>USD 10,500</td><td>Planned</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Key Risks and Mitigations</h2>
+  <p>Primary program risks include LLM API cost spikes (mitigated via per-query cost logging and local Ollama fallback), stale document indexes (mitigated by incremental SHA-256 updates), and hallucination on unindexed HR exceptions (mitigated by a calibrated 0.16 rerank refusal gate). Total approved H1 budget is USD 45,000.</p>
+</body>
+</html>

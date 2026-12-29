@@ -1,0 +1,861 @@
+{
+  "question_set": "eval_questions.json",
+  "total_questions": 13,
+  "top_k": 5,
+  "provider": "local_extractive",
+  "embedding_provider": "local_tfidf_hash",
+  "ablation": [
+    {
+      "mode": "dense",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 0.8,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 0.8,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.2,
+      "latency_p50_ms": 13.69,
+      "latency_p95_ms": 18.14,
+      "ttft_p50_ms": 13.53,
+      "avg_cost_usd": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 0.95,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 1.0,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.0,
+      "latency_p50_ms": 14.07,
+      "latency_p95_ms": 15.73,
+      "ttft_p50_ms": 14.02,
+      "avg_cost_usd": 0.0
+    },
+    {
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 1.0,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.0,
+      "latency_p50_ms": 15.33,
+      "latency_p95_ms": 16.77,
+      "ttft_p50_ms": 15.33,
+      "avg_cost_usd": 0.0
+    }
+  ],
+  "full_results": [
+    {
+      "mode": "dense",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 0.8,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 0.8,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.2,
+      "latency_p50_ms": 13.69,
+      "latency_p95_ms": 18.14,
+      "ttft_p50_ms": 13.53,
+      "avg_cost_usd": 0.0,
+      "details": [
+        {
+          "id": "q01",
+          "question": "How many days per week can employees work remotely after probation?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 19.84,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q02",
+          "question": "What is the annual entitlement and maximum carry forward for Earned Leave?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "onboarding_faq.txt",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 13.27,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q03",
+          "question": "What is the monthly broadband internet reimbursement limit and approval requirement?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "security_incident_playbook.md",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 13.69,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q04",
+          "question": "What is the initial acknowledgement SLA and resolution target for a P1 Critical incident?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "hr_remote_policy.pdf",
+            "security_incident_playbook.md"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 0.9077,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 11.83,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q05",
+          "question": "Within how many hours must a GDPR personal data breach be reported to regulators?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "security_incident_playbook.md",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 15.66,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q06",
+          "question": "What are the default chunk_size, chunk_overlap, and rrf_k values in the technical spec?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 15.69,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q07",
+          "question": "What authentication method and rate limit apply to the /mcp endpoint?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 17.01,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q08",
+          "question": "What is the target TTFT and p95 full answer latency on a 1,000-page corpus?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 0.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 0.0,
+          "refused": true,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 11.89,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q09",
+          "question": "Give an executive summary of the H1 2026 knowledge platform budget and MCP rollout date.",
+          "answerable": true,
+          "expected_sources": [
+            "release_roadmap_q1.html"
+          ],
+          "retrieved_top3": [
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "executive-summariser",
+          "latency_ms": 14.77,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q10",
+          "question": "When are new hires eligible for hardware replacement and what are IT Helpdesk hours?",
+          "answerable": true,
+          "expected_sources": [
+            "onboarding_faq.txt"
+          ],
+          "retrieved_top3": [
+            "onboarding_faq.txt",
+            "onboarding_faq.txt",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 0.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 0.0,
+          "refused": true,
+          "skill_used": "default",
+          "latency_ms": 13.34,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q11",
+          "question": "What is the company cryptocurrency bonus stipend and pet insurance coverage?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1181,
+          "latency_ms": 16.04,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q12",
+          "question": "Who won the 2026 FIFA World Cup final and what was the score?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1424,
+          "latency_ms": 10.74,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q13",
+          "question": "What is the exact Terraform module version used for Kubernetes GPU autoscaling?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1328,
+          "latency_ms": 9.0,
+          "cost_usd": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 0.95,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 1.0,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.0,
+      "latency_p50_ms": 14.07,
+      "latency_p95_ms": 15.73,
+      "ttft_p50_ms": 14.02,
+      "avg_cost_usd": 0.0,
+      "details": [
+        {
+          "id": "q01",
+          "question": "How many days per week can employees work remotely after probation?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 13.01,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q02",
+          "question": "What is the annual entitlement and maximum carry forward for Earned Leave?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 12.47,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q03",
+          "question": "What is the monthly broadband internet reimbursement limit and approval requirement?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "security_incident_playbook.md"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 15.63,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q04",
+          "question": "What is the initial acknowledgement SLA and resolution target for a P1 Critical incident?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "security_incident_playbook.md",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 0.9077,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 13.93,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q05",
+          "question": "Within how many hours must a GDPR personal data breach be reported to regulators?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "security_incident_playbook.md",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 10.7,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q06",
+          "question": "What are the default chunk_size, chunk_overlap, and rrf_k values in the technical spec?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 15.19,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q07",
+          "question": "What authentication method and rate limit apply to the /mcp endpoint?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 12.49,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q08",
+          "question": "What is the target TTFT and p95 full answer latency on a 1,000-page corpus?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 14.18,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q09",
+          "question": "Give an executive summary of the H1 2026 knowledge platform budget and MCP rollout date.",
+          "answerable": true,
+          "expected_sources": [
+            "release_roadmap_q1.html"
+          ],
+          "retrieved_top3": [
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 0.5,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "executive-summariser",
+          "latency_ms": 14.95,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q10",
+          "question": "When are new hires eligible for hardware replacement and what are IT Helpdesk hours?",
+          "answerable": true,
+          "expected_sources": [
+            "onboarding_faq.txt"
+          ],
+          "retrieved_top3": [
+            "onboarding_faq.txt",
+            "onboarding_faq.txt",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "default",
+          "latency_ms": 14.66,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q11",
+          "question": "What is the company cryptocurrency bonus stipend and pet insurance coverage?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.016393,
+          "latency_ms": 14.07,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q12",
+          "question": "Who won the 2026 FIFA World Cup final and what was the score?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.016107,
+          "latency_ms": 15.87,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q13",
+          "question": "What is the exact Terraform module version used for Kubernetes GPU autoscaling?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.016107,
+          "latency_ms": 13.93,
+          "cost_usd": 0.0
+        }
+      ]
+    },
+    {
+      "mode": "hybrid_rerank",
+      "top_k": 5,
+      "num_answerable": 10,
+      "num_unanswerable": 3,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "correctness": 1.0,
+      "faithfulness": 0.9908,
+      "citation_accuracy": 1.0,
+      "refusal_rate": 1.0,
+      "false_refusal_rate": 0.0,
+      "latency_p50_ms": 15.33,
+      "latency_p95_ms": 16.77,
+      "ttft_p50_ms": 15.33,
+      "avg_cost_usd": 0.0,
+      "details": [
+        {
+          "id": "q01",
+          "question": "How many days per week can employees work remotely after probation?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "onboarding_faq.txt",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 13.1,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q02",
+          "question": "What is the annual entitlement and maximum carry forward for Earned Leave?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 14.34,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q03",
+          "question": "What is the monthly broadband internet reimbursement limit and approval requirement?",
+          "answerable": true,
+          "expected_sources": [
+            "hr_remote_policy.pdf"
+          ],
+          "retrieved_top3": [
+            "hr_remote_policy.pdf",
+            "hr_remote_policy.pdf",
+            "security_incident_playbook.md"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 15.77,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q04",
+          "question": "What is the initial acknowledgement SLA and resolution target for a P1 Critical incident?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "security_incident_playbook.md",
+            "security_incident_playbook.md"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 0.9077,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 16.39,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q05",
+          "question": "Within how many hours must a GDPR personal data breach be reported to regulators?",
+          "answerable": true,
+          "expected_sources": [
+            "security_incident_playbook.md"
+          ],
+          "retrieved_top3": [
+            "security_incident_playbook.md",
+            "security_incident_playbook.md",
+            "onboarding_faq.txt"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "policy-qa",
+          "latency_ms": 15.9,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q06",
+          "question": "What are the default chunk_size, chunk_overlap, and rrf_k values in the technical spec?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 14.82,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q07",
+          "question": "What authentication method and rate limit apply to the /mcp endpoint?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 15.13,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q08",
+          "question": "What is the target TTFT and p95 full answer latency on a 1,000-page corpus?",
+          "answerable": true,
+          "expected_sources": [
+            "platform_api_spec.docx"
+          ],
+          "retrieved_top3": [
+            "platform_api_spec.docx",
+            "platform_api_spec.docx",
+            "platform_api_spec.docx"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "tech-spec-explainer",
+          "latency_ms": 12.51,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q09",
+          "question": "Give an executive summary of the H1 2026 knowledge platform budget and MCP rollout date.",
+          "answerable": true,
+          "expected_sources": [
+            "release_roadmap_q1.html"
+          ],
+          "retrieved_top3": [
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html",
+            "release_roadmap_q1.html"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "executive-summariser",
+          "latency_ms": 14.8,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q10",
+          "question": "When are new hires eligible for hardware replacement and what are IT Helpdesk hours?",
+          "answerable": true,
+          "expected_sources": [
+            "onboarding_faq.txt"
+          ],
+          "retrieved_top3": [
+            "onboarding_faq.txt",
+            "onboarding_faq.txt",
+            "hr_remote_policy.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "rr": 1.0,
+          "correctness": 1.0,
+          "faithfulness": 1.0,
+          "citation_accuracy": 1.0,
+          "refused": false,
+          "skill_used": "default",
+          "latency_ms": 17.34,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q11",
+          "question": "What is the company cryptocurrency bonus stipend and pet insurance coverage?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1576,
+          "latency_ms": 15.84,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q12",
+          "question": "Who won the 2026 FIFA World Cup final and what was the score?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1992,
+          "latency_ms": 15.33,
+          "cost_usd": 0.0
+        },
+        {
+          "id": "q13",
+          "question": "What is the exact Terraform module version used for Kubernetes GPU autoscaling?",
+          "answerable": false,
+          "refused": true,
+          "top_score": 0.1435,
+          "latency_ms": 15.77,
+          "cost_usd": 0.0
+        }
+      ]
+    }
+  ],
+  "ablation_markdown": "| Mode | Recall@K | MRR | Correctness | Faithfulness | Citation Acc | Refusal Rate | p50 (ms) | p95 (ms) | Avg Cost ($) |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n| `dense` | 1.000 | 1.000 | 0.800 | 0.991 | 0.800 | 1.000 | 13.7 | 18.1 | 0.000000 |\n| `hybrid` | 1.000 | 1.000 | 0.950 | 0.991 | 1.000 | 1.000 | 14.1 | 15.7 | 0.000000 |\n| `hybrid_rerank` | 1.000 | 1.000 | 1.000 | 0.991 | 1.000 | 1.000 | 15.3 | 16.8 | 0.000000 |"
+}

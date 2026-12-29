@@ -1,0 +1,10 @@
+[project]
+name = "tekdi-configurable-rag-mcp"
+version = "1.0.0"
+description = "Configurable RAG Assistant with hybrid retrieval, hot-reloaded skills, evaluation harness, and MCP server (stdio + Streamable HTTP)."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
